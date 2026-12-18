@@ -1,0 +1,686 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #111111;
+    border-bottom: 1px solid #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h2 {
+    color: #d4af37;
+    font-size: 30px;
+    font-weight:bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #d4af37;
+    bottom: -8px;
+    left: 0;
+    transition: 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* Home Section */
+#home {
+    
+    flex-direction: column;
+   
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    
+
+ background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://images.unsplash.com/photo-1544025162-d76694265947");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 58px;
+    color: #d4af37;
+    margin-bottom: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+#home p {
+    font-size: 21px;
+    color: #ffffff;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+button {
+    background: #d4af37;
+    color: #111111;
+    border: 2px solid #d4af37;
+    padding: 16px 38px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: transparent;
+    color: #d4af37;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(212,175,55,0.25);
+}
+
+/* Mobile Design */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 25px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+}
+
+/* HOME SECTION */
+
+  
+
+/* MENU SECTION */
+
+#menu {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #181818;
+}
+
+#menu h2 {
+    color: #d4af37;
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.food-card {
+    background: #202020;
+    width: 280px;
+    padding: 15px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.food-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    border-color: #d4af37;
+    box-shadow:
+        0 15px 35px rgba(212, 175, 55, 0.25),
+        0 0 15px rgba(212, 175, 55, 0.12);
+}
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease;
+}
+
+.food-card:hover img {
+    transform: scale(1.06);
+}
+
+.food-card h3 {
+    color: #d4af37;
+    font-size: 22px;
+    margin: 20px 0 12px;
+    letter-spacing: 0.5px;
+}
+
+.food-card p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.food-card span {
+    display: block;
+    color: #d4af37;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BOOKING SECTION */
+#booking {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #111111, #252525);
+}
+
+#booking h2 {
+    color: #d4af37;
+    font-size: 38px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+#bookingForm {
+    max-width: 450px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background: #181818;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+#bookingForm input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: #252525;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#bookingForm input:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.2);
+}
+
+#bookingForm input::placeholder {
+    color: #aaaaaa;
+}
+
+#bookingMessage {
+    color: #d4af37;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* ADD TO CART BUTTON */
+
+.add-to-cart {
+    margin-top: 15px;
+    width: 100%;
+}
+
+/* SHOPPING CART DESIGN */
+#cart {
+    background: #181818;
+    padding: 80px 8%;
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+#cart h2 {
+    color: #d4af37;
+    font-size: 36px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+#cartItems {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: white;
+    background: #222222;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 10px;
+    border-bottom: 1px solid #444;
+    font-size: 16px;
+}
+
+#cart h3 {
+    color: #d4af37;
+    font-size: 24px;
+    margin: 25px;
+}
+
+/* FINAL MOBILE IMPROVEMENTS */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 12px;
+    }
+
+    header h2 {
+        font-size: 24px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    #home {
+        min-height: 75vh;
+        padding: 25px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    #menu h2,
+    #booking h2,
+    #cart h2 {
+        font-size: 28px;
+    }
+
+    .food-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    #bookingForm {
+        padding: 20px;
+    }
+
+    #cart {
+        padding: 50px 15px;
+    }
+
+    .cart-item {
+        font-size: 14px;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home {
+        min-height: 70vh;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    #menu {
+        padding: 50px 15px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    #booking {
+        padding: 50px 15px;
+    }
+
+    #bookingForm {
+        width: 100%;
+    }
+
+    #cart {
+        padding: 40px 15px;
+    }
+
+    .cart-item {
+        font-size: 14px;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+
+#changeText {
+    
+    font-size: 18px;
+    margin-top: 20px;
+    display: block;
+    cursor: pointer;
+}
+
+
+
+
+
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 80px 10%;
+    text-align: center;
+    background: #181818;
+}
+
+#about h2,
+#contact h2 {
+    color: #d4af37;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+#about p {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: #111111;
+}
+
+#contact p {
+    color: #cccccc;
+    font-size: 18px;
+    margin: 15px;
+}
+
+
+
+
+/* WHATSAPP BUTTON */
+.whatsapp-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+/* CHECKOUT SECTION */
+#checkout {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #181818, #252525);
+}
+
+#checkout h2 {
+    color: #d4af37;
+    font-size: 38px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+#checkoutForm {
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    background: #111111;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#checkoutForm input,
+#checkoutForm textarea {
+    width: 100%;
+    padding: 15px;
+    background: #252525;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+#checkoutForm input:focus,
+#checkoutForm textarea:focus {
+    border-color: #d4af37;
+}
+
+#checkoutForm textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+@media (max-width: 600px) {
+    #checkout {
+        padding: 50px 15px;
+    }
+
+    #checkout h2 {
+        font-size: 28px;
+    }
+
+    #checkoutForm {
+        padding: 20px;
+    }
+}
+
+
+
+/* ORDER SUCCESS MESSAGE */
+
+#orderSuccess {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #181818;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+}
+
+#orderSuccess h3 {
+    color: #d4af37;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+#orderSuccess p {
+    color: white;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+#confirmWhatsApp {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #d4af37;
+    color: #111;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#confirmWhatsApp:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+
+/* MOBILE NAVIGATION */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: #d4af37;
+    border: 2px solid #d4af37;
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #181818;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+        border-top: 1px solid #d4af37;
+        z-index: 1000;
+    }
+
+    header nav.active {
+        display: flex;
+    }
+}
+
+
+
+
+
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
